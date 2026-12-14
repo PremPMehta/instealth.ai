@@ -11,20 +11,20 @@
 <br>
 
 <p align="center">
-  <img src="assets/compare.svg" alt="Head to head: inStealth nano 100% accuracy, 15.6M params, 34 ms vs Gemma 3 270M 40%, 268M, 337 ms vs LFM2.5-350M 36%, 354M, 2.2 s" width="100%">
+  <img src="assets/compare.svg" alt="Head to head: inStealth nano 100% at 15.6M params vs Qwen3.5-0.8B 81%, LFM2.5-1.2B 67%, Gemma 3 270M 40%, LFM2.5-350M 36%" width="100%">
 </p>
 
 ## Benchmarks
 
-Same 124 held-out tests, same machine, same CPU.
+Same 124 held-out tests, same machine.
 
 | Model | Released | Parameters | Accuracy | Time per answer |
 |:--|:--|--:|--:|--:|
 | **inStealth nano** | **2026** | **15.6M** | **124 / 124 · 100%** | **34 ms** |
+| Alibaba Qwen3.5-0.8B | Feb 2026 | 752M | 100 / 124 · 81% | †  |
+| Liquid AI LFM2.5-1.2B | Jan 2026 | 1.17B | 83 / 124 · 67% | † |
 | Google Gemma 3 270M | Jul 2025 | 268M | 49 / 124 · 40% | 337 ms |
 | Liquid AI LFM2.5-350M | Mar 2026 | 354M | 45 / 124 · 36% | 2.2 s* |
-| Alibaba Qwen3.5-0.8B | Feb 2026 | 873M | *running* | |
-| Liquid AI LFM2.5-1.2B | Jan 2026 | 1.17B | *running* | |
 
 <details>
 <summary><b>How we tested</b></summary>
@@ -35,6 +35,7 @@ Same 124 held-out tests, same machine, same CPU.
 - **Fairness:** the other models got the same task instructions plus worked examples in every prompt. We didn't fine-tune them.
 - **Hardware:** Apple M4 CPU, 4 threads, full precision, one answer at a time.
 - **\*LFM2.5 timing:** its hybrid layers may run on a slower fallback path in this setup, so treat its time as an upper bound.
+- **†Qwen3.5 and LFM2.5-1.2B** were scored on the Mac's GPU because their newer layer types ran too slowly on CPU here. Their accuracy counts; their speed isn't comparable, so it isn't shown. Qwen3.5-0.8B's 752M is the text model we loaded.
 - **Limits:** these are early lab tests on our own task sets, not a general benchmark.
 
 </details>
