@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Core size on disk: baseline 135M fp32 260 MB; nano 15.6M fp32 62 MB; nano int8 about 16 MB, estimated; nano 4-bit about 8 MB, estimated.">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1280" height="400" rx="20" fill="#050505"/>
+  <text x="56" y="62" class="mono" font-size="13" fill="#6e6e73" letter-spacing="2.5">N°01 · CORE SIZE ON DISK</text>
+  <text x="56" y="104" class="sans" font-size="34" font-weight="700" fill="#f8f8f8" letter-spacing="-1">From 260 MB to single digits.</text>
+  <!-- scale: 760px = 260 MB, bars start at x=400 -->
+  <g class="sans" font-size="17">
+    <text x="56" y="168" fill="#8a8a8e">Baseline 135M · fp32</text>
+    <rect x="400" y="148" width="760" height="28" rx="3" fill="#2a2a2d"/>
+    <text x="1172" y="168" fill="#8a8a8e" font-weight="600">260 MB</text>
+
+    <text x="56" y="224" fill="#f8f8f8">Nano 15.6M · fp32</text>
+    <rect x="400" y="204" width="181" height="28" rx="3" fill="#f8f8f8"/>
+    <text x="593" y="224" fill="#f8f8f8" font-weight="600">62 MB</text>
+    <text x="680" y="224" class="mono" font-size="12" fill="#6e6e73" letter-spacing="1.5">MEASURED</text>
+
+    <text x="56" y="280" fill="#c9ab6b">Nano 15.6M · int8</text>
+    <rect x="401" y="261" width="46" height="26" rx="3" fill="none" stroke="#c9ab6b" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="461" y="280" fill="#c9ab6b" font-weight="600">~16 MB</text>
+    <text x="548" y="280" class="mono" font-size="12" fill="#6e6e73" letter-spacing="1.5">ESTIMATE</text>
+
+    <text x="56" y="336" fill="#c9ab6b">Nano 15.6M · 4-bit</text>
+    <rect x="401" y="317" width="23" height="26" rx="3" fill="none" stroke="#c9ab6b" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="438" y="336" fill="#c9ab6b" font-weight="600">~8 MB</text>
+    <text x="516" y="336" class="mono" font-size="12" fill="#6e6e73" letter-spacing="1.5">ESTIMATE</text>
+  </g>
+  <text x="56" y="380" class="mono" font-size="11" fill="#4a4a4f" letter-spacing="1.5">DASHED = NOT YET EXPORTED. ESTIMATED FROM PARAMETER COUNT × BITS.</text>
+</svg>
