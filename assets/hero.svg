@@ -10,15 +10,15 @@
     </style>
   </defs>
   <rect width="1280" height="460" rx="20" fill="#050505"/>
-  <text x="56" y="64" class="mono" font-size="15" fill="#6e6e73" letter-spacing="3">N°00 · LIVING AI CORE</text>
+  <text x="56" y="64" class="mono" font-size="15" fill="#6e6e73" letter-spacing="3">N°00 · NANO CORE</text>
   <text x="1224" y="64" class="mono" font-size="15" fill="#6e6e73" letter-spacing="3" text-anchor="end">v0 · IN STEALTH</text>
   <ellipse cx="236" cy="236" rx="190" ry="190" fill="url(#halo)"/>
   <rect x="180" y="124" width="112" height="224" rx="5" fill="#f8f8f8"/>
   <rect x="229" y="124" width="14" height="224" fill="#c9ab6b"/>
   <text x="420" y="228" class="sans" font-size="104" font-weight="700" letter-spacing="-4" fill="#f8f8f8">in<tspan fill="#c9ab6b">Stealth</tspan><tspan fill="#6e6e73" font-weight="500">.ai</tspan></text>
   <text x="424" y="288" class="sans" font-size="30" fill="#d6d6d6" letter-spacing="-0.5">This time, size does matter. <tspan fill="#c9ab6b" font-weight="600">Smaller wins.</tspan></text>
-  <text x="424" y="330" class="sans" font-size="19" fill="#8a8a8e">Flagship-phone AI, shrunk until it runs on a ₹8k phone. Offline. On-device. No cloud.</text>
+  <text x="424" y="330" class="sans" font-size="19" fill="#8a8a8e">A model a fraction of the size, keeping pace with the big ones.</text>
   <line x1="56" y1="400" x2="1224" y2="400" stroke="#1f1f22" stroke-width="1"/>
-  <text x="56" y="430" class="mono" font-size="13" fill="#6e6e73" letter-spacing="3">OFFLINE · ON-DEVICE · PLUG-IN SKILLS</text>
+  <text x="56" y="430" class="mono" font-size="13" fill="#6e6e73" letter-spacing="3">SMALLER · FASTER · JUST AS ACCURATE</text>
   <text x="1224" y="430" class="mono" font-size="13" fill="#c9ab6b" letter-spacing="3" text-anchor="end">THE DOOR IS CLOSED. FOR NOW.</text>
 </svg>

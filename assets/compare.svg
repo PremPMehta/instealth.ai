@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 520" width="1280" height="520" role="img" aria-label="Head to head on the same 124 held-out tests. Accuracy: inStealth nano 100%, Gemma 3 270M 40%, LFM2.5-350M 36%. Parameters: 15.6M vs 268M vs 354M. Time per answer: 34 ms vs 337 ms vs 2.2 s.">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .h { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; letter-spacing: 2.5px; fill: #c9ab6b; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; fill: #6e6e73; }
+      .n { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; fill: #8a8a8e; }
+      .us { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #f8f8f8; }
+      .v { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 600; fill: #8a8a8e; }
+      .vu { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #c9ab6b; }
+    </style>
+  </defs>
+  <rect width="1280" height="520" rx="20" fill="#050505"/>
+  <text x="56" y="62" class="mono" font-size="13" fill="#6e6e73" letter-spacing="2.5">N°01 · HEAD TO HEAD</text>
+  <text x="56" y="106" class="sans" font-size="36" font-weight="700" fill="#f8f8f8" letter-spacing="-1">17× smaller. 10× faster. 2.5× more accurate.</text>
+
+  <!-- column 1: accuracy (scale 100% = 300px) -->
+  <text x="56" y="164" class="h">ACCURACY</text>
+  <text x="56" y="186" class="sub">higher is better</text>
+  <text x="56" y="232" class="us">inStealth nano</text>
+  <rect x="56" y="242" width="300" height="22" rx="3" fill="#c9ab6b"/>
+  <text x="56" y="290" class="vu">100%</text>
+  <text x="56" y="330" class="n">Gemma 3 270M</text>
+  <rect x="56" y="340" width="119" height="22" rx="3" fill="#3a3a3c"/>
+  <text x="187" y="357" class="v">40%</text>
+  <text x="56" y="404" class="n">LFM2.5-350M</text>
+  <rect x="56" y="414" width="109" height="22" rx="3" fill="#3a3a3c"/>
+  <text x="177" y="431" class="v">36%</text>
+
+  <line x1="420" y1="150" x2="420" y2="440" stroke="#1f1f22"/>
+
+  <!-- column 2: parameters (scale 354M = 300px) -->
+  <text x="456" y="164" class="h">MODEL SIZE</text>
+  <text x="456" y="186" class="sub">parameters · smaller is better</text>
+  <text x="456" y="232" class="us">inStealth nano</text>
+  <rect x="456" y="242" width="13" height="22" rx="3" fill="#c9ab6b"/>
+  <text x="481" y="259" class="vu">15.6M</text>
+  <text x="456" y="330" class="n">Gemma 3 270M</text>
+  <rect x="456" y="340" width="227" height="22" rx="3" fill="#3a3a3c"/>
+  <text x="695" y="357" class="v">268M</text>
+  <text x="456" y="404" class="n">LFM2.5-350M</text>
+  <rect x="456" y="414" width="300" height="22" rx="3" fill="#3a3a3c"/>
+  <text x="768" y="431" class="v">354M</text>
+
+  <line x1="820" y1="150" x2="820" y2="440" stroke="#1f1f22"/>
+
+  <!-- column 3: latency (scale 400 ms = 300px; LFM capped) -->
+  <text x="856" y="164" class="h">TIME PER ANSWER</text>
+  <text x="856" y="186" class="sub">same CPU · lower is better</text>
+  <text x="856" y="232" class="us">inStealth nano</text>
+  <rect x="856" y="242" width="26" height="22" rx="3" fill="#c9ab6b"/>
+  <text x="894" y="259" class="vu">34 ms</text>
+  <text x="856" y="330" class="n">Gemma 3 270M</text>
+  <rect x="856" y="340" width="253" height="22" rx="3" fill="#3a3a3c"/>
+  <text x="1121" y="357" class="v">337 ms</text>
+  <text x="856" y="404" class="n">LFM2.5-350M</text>
+  <rect x="856" y="414" width="300" height="22" rx="3" fill="#3a3a3c"/>
+  <path d="M1150 410 l8 15 l-8 15" fill="none" stroke="#050505" stroke-width="3"/>
+  <text x="1168" y="431" class="v">2.2 s*</text>
+
+  <line x1="56" y1="468" x2="1224" y2="468" stroke="#1f1f22"/>
+  <text x="56" y="496" class="mono" font-size="11" fill="#4a4a4f" letter-spacing="1.5">124 HELD-OUT TESTS · SAME APPLE M4 CPU, 4 THREADS · OTHER MODELS GIVEN WORKED EXAMPLES · *BAR CUT, SEE NOTES</text>
+</svg>
