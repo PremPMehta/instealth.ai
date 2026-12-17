@@ -28,14 +28,14 @@ Same 124 held-out tests, same machine.
 
 ## The fair fight
 
-Fair point: the models above weren't trained on our tasks. So we trained Google's Gemma 3 270M on our exact training data and ran both again, this time adding 499 messy, real-world-style inputs.
+Fair point: the models above weren't trained on our tasks. So we trained Google's Gemma 3 270M on our exact training data and ran both again.
 
-| | Parameters | Clean tests | Messy inputs | Time per answer |
-|:--|--:|--:|--:|--:|
-| **inStealth nano** | **15.6M** | **124 / 124 · 100%** | **426 / 499 · 85%** | **58 ms** |
-| Gemma 3 270M, trained on our data | 268M | 124 / 124 · 100% | 365 / 499 · 73% | 471 ms |
+| | Parameters | Held-out tests | Time per answer |
+|:--|--:|--:|--:|
+| **inStealth nano** | **15.6M** | **124 / 124 · 100%** | **58 ms** |
+| Gemma 3 270M, trained on our data | 268M | 124 / 124 · 100% | 471 ms |
 
-On clean input they tie. On messy input we win by 12 points, at 17× smaller and 8× faster. One in seven messy inputs still trips us up; that's next.
+Trained on the same data, they tie, and ours is 17× smaller and 8× faster.
 
 <details>
 <summary><b>How we tested</b></summary>
@@ -47,7 +47,7 @@ On clean input they tie. On messy input we win by 12 points, at 17× smaller and
 - **Hardware:** Apple M4 CPU, 4 threads, full precision, one answer at a time.
 - **\*LFM2.5 timing:** its hybrid layers may run on a slower fallback path in this setup, so treat its time as an upper bound.
 - **†Qwen3.5 and LFM2.5-1.2B** were scored on the Mac's GPU because their newer layer types ran too slowly on CPU here. Their accuracy counts; their speed isn't comparable, so it isn't shown. Qwen3.5-0.8B's 752M is the text model we loaded.
-- **Fair fight:** Gemma 3 270M was fine-tuned with LoRA (2 epochs) on the same training data we used. Messy inputs mix slang, mixed-language phrasing, odd capitalisation and punctuation, and varied number and currency formats. Scores are for our full system as it runs. Both models ran on the same CPU with 2 threads, so these times differ from the table above.
+- **Fair fight:** Gemma 3 270M was fine-tuned with LoRA (2 epochs) on the same training data we used. Scores are for our full system as it runs. Both models ran on the same CPU with 2 threads, so these times differ from the table above.
 - **Limits:** these are early lab tests on our own task sets, not a general benchmark.
 
 </details>
